@@ -1,0 +1,138 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #faf3ef;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    width: 330px;
+    background: white;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.15);
+    position: relative;
+    overflow: hidden;
+}
+
+.shape {
+    width: 330px;             
+    height: 230px;
+    background: linear-gradient(45deg, #ff9ea8, #8a4b96, #ffe38d);
+    position: absolute;
+    top: -150px;             
+    left: -10px;               
+    border-radius: 50%;
+    filter: blur(1.5px);
+    opacity: 0.90;            
+}
+
+
+
+
+.title {
+    margin-top: 70px;  
+    font-size: 28px;
+    font-weight: bold;
+    color: #4a2950;    
+    text-align: center;
+    position: relative;
+}
+
+
+form {
+    margin-top: 30px;
+}
+
+label {
+    font-size: 14px;
+    color: #444;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-bottom: 2px solid #ccc;
+    margin-bottom: 20px;
+    font-size: 14px;
+    background: transparent;
+    outline: none;
+}
+
+.circle-btn {
+    width: 55px;
+    height: 55px;
+    background: #8a4b96;
+    color: white;
+    border-radius: 50%;
+    border: none;
+    font-size: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    margin: auto;
+}
+
+.circle-btn:hover {
+    background: #6e357c;
+}
+
+.links {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.links a {
+    color: #6e357c;
+    text-decoration: none;
+}
+
+
+/* -------- Protected Page Style -------- */
+
+.protected-container {
+    width: 330px;
+    background: white;
+    padding: 30px;
+    margin: auto;
+    margin-top: 60px;
+    border-radius: 25px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.15);
+    position: relative;
+    text-align: center;
+}
+
+.protected-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #4a2950;
+    margin-bottom: 15px;
+}
+
+.success {
+    color: #6e357c;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.back-btn {
+    display: inline-block;
+    color: white;
+    background: #8a4b96;
+    padding: 12px 25px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.back-btn:hover {
+    background: #6e357c;
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="Main.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="shape"></div>
+
+    <h1 class="title">Welcome Back</h1>
+    <p id="error" style="color:red; display:none;">
+    Invalid username or password
+</p>
+
+<script>
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("error") === "1") {
+        document.getElementById("error").style.display = "block";
+    }
+</script>
+
+
+    <form method="post" action="/login">
+
+        <label>Username</label>
+        <input type="text" name="username"  required>
+
+        <label>Password</label>
+        <input type="password" name="password" placeholder="••••••••" required>
+
+        <button class="circle-btn">Login</button>
+
+    </form>
+
+    <div class="links">
+        <a href="register.html">Sign up</a>
+    </div>
+
+</div>
+
+</body>
+</html>
